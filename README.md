@@ -34,7 +34,7 @@ docker compose up -d --build
 curl http://localhost/health
 ```
 
-To change which bugs are fixed: `FIXED_BUGS=idor docker compose up -d`.
+To change which bugs are fixed: `FIXED_BUGS=idor docker compose up -d`. To see who is connecting (for example ARTEX's egress IP): `docker compose logs -f`.
 
 When you're done: `docker compose down`, then close port 80 or terminate the instance.
 
